@@ -20,7 +20,6 @@
         <opentelemetry.version>1.68.0</opentelemetry.version>
         <!-- Direct dependency versions. -->
         <tools.jackson.version>3.3.0</tools.jackson.version>
-        <bouncycastle.version>1.87</bouncycastle.version>
     </properties>
 
     <dependencyManagement>
@@ -78,8 +77,8 @@
         </dependency>
         <dependency>
             <groupId>org.bouncycastle</groupId>
-            <artifactId>bcutil-jdk18on</artifactId>
-            <version>${bouncycastle.version}</version>
+            <artifactId>bcpkix-jdk18on</artifactId>
+            <version>1.87</version>
         </dependency>
         <dependency>
             <groupId>tools.jackson.core</groupId>
