@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: "maven"
+    directory: "/FunctionApp"
+    schedule:
+      interval: "cron"
+      cronjob: "24 0 1 * *"
+      timezone: "Etc/UTC"
+    groups:
+      maven-dependencies:
+        patterns:
+          - "*"
+    assignees:
+      - "dkontyko"
