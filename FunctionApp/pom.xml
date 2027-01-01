@@ -15,11 +15,11 @@
         <java.version>25</java.version>
         <functionAppName>RestPdfFormFiller</functionAppName>
         <!-- Security overrides until the upstream Azure and Graph SDKs adopt these fixes. -->
-        <netty.version>4.2.21.Final</netty.version>
-        <jackson2.version>2.23.0</jackson2.version>
-        <opentelemetry.version>1.68.0</opentelemetry.version>
+        <netty.version>4.2.22.Final</netty.version>
+        <jackson2.version>2.23.1</jackson2.version>
+        <opentelemetry.version>1.69.1</opentelemetry.version>
         <!-- Direct dependency versions. -->
-        <tools.jackson.version>3.3.0</tools.jackson.version>
+        <tools.jackson.version>3.3.1</tools.jackson.version>
     </properties>
 
     <dependencyManagement>
@@ -62,18 +62,18 @@
         <dependency>
             <groupId>com.microsoft.graph</groupId>
             <artifactId>microsoft-graph</artifactId>
-            <version>6.75.0</version>
+            <version>6.76.0</version>
         </dependency>
         <dependency>
             <groupId>com.azure</groupId>
             <artifactId>azure-identity</artifactId>
-            <version>1.19.0</version>
+            <version>1.19.1</version>
         </dependency>
 
         <dependency>
             <groupId>com.github.librepdf</groupId>
             <artifactId>openpdf</artifactId>
-            <version>4.0.0</version>
+            <version>4.0.1</version>
         </dependency>
         <dependency>
             <groupId>org.bouncycastle</groupId>
